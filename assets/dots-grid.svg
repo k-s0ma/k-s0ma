@@ -316,10 +316,10 @@
   <circle cx="384.9" cy="40.8" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 712ms both;"/>
   <circle cx="384.9" cy="49.8" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 722ms both;"/>
   <circle cx="384.9" cy="58.9" r="1.8" class="key" opacity="0.38" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 732ms both;"/>
-  <circle cx="394" cy="4.5" r="1.8" class="key" opacity="0.74" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 688ms both;"/>
+  <circle cx="394" cy="4.5" r="1.8" class="key" opacity="0.61" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 688ms both;"/>
   <circle cx="394" cy="13.6" r="1.8" class="key" opacity="0.51" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 698ms both;"/>
   <circle cx="394" cy="22.6" r="1.8" class="key" opacity="1.00" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 708ms both;"/>
-  <circle cx="394" cy="31.7" r="1.8" class="key" opacity="0.61" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 718ms both;"/>
+  <circle cx="394" cy="31.7" r="1.8" class="key" opacity="0.64" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 718ms both;"/>
   <circle cx="394" cy="40.8" r="1.8" class="key" opacity="0.37" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 728ms both;"/>
   <circle cx="394" cy="49.8" r="1.8" class="key" opacity="0.37" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 738ms both;"/>
   <circle cx="394" cy="58.9" r="1.8" class="key" opacity="0.73" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 748ms both;"/>
@@ -360,8 +360,8 @@
   <circle cx="439.2" cy="58.9" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 828ms both;"/>
   <circle cx="448.3" cy="4.5" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 784ms both;"/>
   <circle cx="448.3" cy="13.6" r="1.8" class="key" opacity="0.36" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 794ms both;"/>
-  <circle cx="448.3" cy="22.6" r="1.8" class="key" opacity="0.58" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 804ms both;"/>
-  <circle cx="448.3" cy="31.7" r="1.8" class="key" opacity="0.43" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 814ms both;"/>
+  <circle cx="448.3" cy="22.6" r="1.8" class="key" opacity="0.59" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 804ms both;"/>
+  <circle cx="448.3" cy="31.7" r="1.8" class="key" opacity="0.45" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 814ms both;"/>
   <circle cx="448.3" cy="40.8" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 824ms both;"/>
   <circle cx="448.3" cy="49.8" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 834ms both;"/>
   <circle cx="448.3" cy="58.9" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 844ms both;"/>
@@ -376,8 +376,9 @@
   <circle cx="466.4" cy="13.6" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 826ms both;"/>
   <circle cx="466.4" cy="22.6" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 836ms both;"/>
   <circle cx="466.4" cy="31.7" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 846ms both;"/>
-  <circle cx="466.4" cy="40.8" r="1.8" class="key" opacity="0.54" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 856ms both;"/>
+  <circle cx="466.4" cy="40.8" r="1.8" class="key" opacity="0.53" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 856ms both;"/>
   <circle cx="466.4" cy="49.8" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 866ms both;"/>
   <circle cx="466.4" cy="58.9" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 876ms both;"/>
-  <circle cx="475.5" cy="4.5" r="1.8" class="sub" opacity="0.35" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 832ms both;"/>
+  <circle cx="475.5" cy="4.5" r="1.8" class="key" opacity="0.41" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 832ms both;"/>
+  <circle cx="475.5" cy="13.6" r="1.8" class="key" opacity="0.70" style="animation: fade 500ms cubic-bezier(.2,.7,.2,1) 842ms both;"/>
 </svg>
